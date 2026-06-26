@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accessible personal portfolio showcasing projects, skills, and contact information using semantic HTML5 and WCAG best practices.">
+  <meta name="keywords" content="personal portfolio, accessible web design, semantic HTML5, front-end developer, UX design">
+  <meta name="author" content="Your Name">
+  <title>Accessible Portfolio | Your Name</title>
+  <link rel="canonical" href="https://www.example.com/">
+  <style>
+    :focus-visible { outline: 3px solid #005fcc; outline-offset: 3px; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #111; background: #f7f7f7; }
+    header, nav, main, section, article, footer, aside { display: block; }
+    .site-header, .site-footer { background: #ffffff; padding: 1rem 1.5rem; border-bottom: 1px solid #ddd; }
+    .site-nav a { color: #005fcc; text-decoration: none; margin-right: 1rem; }
+    .hero { padding: 2rem 1.5rem; background: #eef4ff; }
+    .grid { display: grid; gap: 1.5rem; }
+    .projects { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    form { max-width: 540px; margin: 0; }
+    fieldset { border: none; padding: 0; margin: 0; }
+    label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+    input, textarea, button { width: 100%; padding: 0.85rem; border: 1px solid #ccc; border-radius: 4px; }
+    button { background: #005fcc; color: #fff; border: none; cursor: pointer; }
+    button:hover, button:focus { background: #003f8a; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" style="position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="site-branding">
+      <h1>Your Name</h1>
+      <p>Accessible front-end developer and designer</p>
+    </div>
+    <nav class="site-nav" role="navigation" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.html">Resume</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div>
+        <p>Welcome to my portfolio</p>
+        <h2 id="hero-heading">I build accessible web experiences with semantic HTML5</h2>
+        <p>Discover projects, skills, and a contact form designed for all users.</p>
+        <p><strong>Location:</strong> Remote | Worldwide</p>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading" class="about">
+      <header>
+        <h2 id="about-heading">About Me</h2>
+      </header>
+      <p>I am a user-focused developer specializing in building inclusive, responsive websites. My work emphasizes semantic structure, clear navigation, and optimized accessibility.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading" class="projects grid">
+      <header>
+        <h2 id="projects-heading">Featured Projects</h2>
+      </header>
+      <article aria-labelledby="project-1-title">
+        <h3 id="project-1-title">Project One</h3>
+        <p>Accessible website redesign for a nonprofit organization.</p>
+      </article>
+      <article aria-labelledby="project-2-title">
+        <h3 id="project-2-title">Project Two</h3>
+        <p>Responsive portfolio built with semantic HTML5 and ARIA landmarks.</p>
+      </article>
+      <article aria-labelledby="project-3-title">
+        <h3 id="project-3-title">Project Three</h3>
+        <p>Performance-focused landing page with strong SEO fundamentals.</p>
+      </article>
+    </section>
+
+    <aside aria-labelledby="skills-heading" class="skills" style="padding:1.5rem; background:#fff; border-top:1px solid #ddd;">
+      <h2 id="skills-heading">Core Skills</h2>
+      <ul>
+        <li>Semantic HTML5</li>
+        <li>WCAG 2.1 accessibility</li>
+        <li>Keyboard navigation</li>
+        <li>SEO optimization</li>
+      </ul>
+    </aside>
+
+    <section id="contact" aria-labelledby="contact-heading" class="contact" style="padding:1.5rem; background:#ffffff; border-top:1px solid #ddd;">
+      <header>
+        <h2 id="contact-heading">Contact Me</h2>
+        <p>Use the form below to get in touch. All fields are keyboard accessible and labeled clearly.</p>
+      </header>
+      <form action="/submit" method="post" aria-describedby="contact-instructions">
+        <p id="contact-instructions">Fields marked with an asterisk (*) are required.</p>
+        <fieldset>
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" required aria-required="true" />
+        </fieldset>
+        <fieldset>
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required aria-required="true" />
+        </fieldset>
+        <fieldset>
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="6" required aria-required="true"></textarea>
+        </fieldset>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>© 2026 Your Name. Built with semantic HTML5 for accessibility and search engine readiness.</p>
+    <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms</a></p>
+  </footer>
+</body>
+</html>
